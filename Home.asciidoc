@@ -1,7 +1,4 @@
-Welcome to the leet-code wiki!
-Cheat Sheet for the time complexity
-
-get  add  contains next remove(0) iterator.remove
+                      get  add  contains next remove(0) iterator.remove
 ArrayList             O(1) O(1) O(n)     O(1) O(n)      O(n)
 LinkedList            O(n) O(1) O(n)     O(1) O(1)      O(1)
 CopyOnWrite-ArrayList O(1) O(n) O(n)     O(1) O(n)      O(n)
