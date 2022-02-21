@@ -1,7 +1,7 @@
 Welcome to the leet-code wiki!
 Cheat Sheet for the time complexity
 
-`                      get  add  contains next remove(0) iterator.remove
+get  add  contains next remove(0) iterator.remove
 ArrayList             O(1) O(1) O(n)     O(1) O(n)      O(n)
 LinkedList            O(n) O(1) O(n)     O(1) O(1)      O(1)
 CopyOnWrite-ArrayList O(1) O(n) O(n)     O(1) O(n)      O(n)
@@ -35,4 +35,4 @@ PriorityBlockingQueue O(log n) O(1) O(log n) O(1)
 DelayQueue            O(log n) O(1) O(log n) O(1)
 LinkedList            O(1)     O(1) O(1)     O(1)
 ArrayDeque            O(1)     O(1) O(1)     O(1)
-LinkedBlockingDeque   O(1)     O(1) O(1)     O(1)`
+LinkedBlockingDeque   O(1)     O(1) O(1)     O(1)
