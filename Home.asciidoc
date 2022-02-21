@@ -36,3 +36,4 @@ LinkedBlockingDeque   O(1)     O(1) O(1)     O(1)
 
 Selection Sort O(n2)
 Bubble Sort = O(n2)
+Insertion Sort = O(n2) 
